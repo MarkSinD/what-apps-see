@@ -4,6 +4,10 @@
 
 **[Скачать последнюю версию](https://github.com/MarkSinD/what-apps-see/releases/latest)** · Android 10 и новее · [English](#english)
 
+> Готового файла для установки пока нет: первый выпуск готовится. Собрать приложение можно [самому](#собрать-самому).
+>
+> No ready-made file yet: the first release is being prepared. You can build the app yourself, see [English](#english).
+
 <p>
 <img src="docs/home.png" width="200" alt="Главный экран приложения с кнопкой «Начать проверку»">
 <img src="docs/choose.png" width="200" alt="Выбор режима: без VPN, VPN включён, приложение исключено">
