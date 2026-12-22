@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Тестовый VPN без интернета»: поднимает пустой туннель через VpnService, ничего никуда не передаёт.
+     Нужен, чтобы повторить проверку без настоящей VPN-программы, в том числе на эмуляторе. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="lab.nettun">
+
+    <!-- Видимость проверяемого приложения: без неё Android 11 и новее может ответить, что оно не установлено.
+         Идентификатор подставляет build.py, он записан там в одном месте. -->
+    <queries><!-- OBSERVERS --></queries>
+
+    <application android:label="@string/app_name" android:theme="@style/AppTheme" android:allowBackup="false" android:supportsRtl="true">
+        <activity android:name=".MainActivity" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <service android:name=".TunService"
+            android:permission="android.permission.BIND_VPN_SERVICE"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.net.VpnService" />
+            </intent-filter>
+            <!-- Режим «всегда включён» для теста не нужен. -->
+            <meta-data android:name="android.net.VpnService.SUPPORTS_ALWAYS_ON" android:value="false" />
+        </service>
+    </application>
+</manifest>

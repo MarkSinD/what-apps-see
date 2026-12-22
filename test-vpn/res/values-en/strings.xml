@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Test VPN, no internet</string>
+    <string name="hint">This is not a VPN service. Use it to try the “What an app sees” app if you have no VPN app of your own.\n\nWhile the test VPN is on, apps inside it have no internet. It sends nothing anywhere. Turn it off after the check.</string>
+    <string name="btn_full">Turn on for all apps</string>
+    <string name="btn_exclude">Turn on, but exclude “What an app sees”</string>
+    <string name="btn_off">Turn off</string>
+    <string name="btn_leak">For developers: turn on with one route excluded</string>
+    <string name="btn_leak_old">Excluded route: needs Android 13 or newer</string>
+    <string name="st_off">Test VPN is off</string>
+    <string name="st_full">Test VPN is on for all apps</string>
+    <string name="st_exclude">Test VPN is on, “What an app sees” is excluded</string>
+    <string name="st_leak">Test VPN is on, one route is excluded</string>
+    <string name="st_wait">Waiting for your consent in the Android window</string>
+    <string name="st_working">Please wait…</string>
+    <string name="st_no_consent">Test VPN is off: Android did not allow it, there was no consent</string>
+    <string name="st_no_observer">Test VPN is off: “What an app sees” is not installed, nothing to exclude</string>
+    <string name="st_revoked">Test VPN is off: stopped by Android or by another VPN app</string>
+    <string name="st_error">Test VPN is off: Android returned an error</string>
+</resources>

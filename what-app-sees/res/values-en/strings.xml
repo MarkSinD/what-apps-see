@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">What an app sees</string>
+
+    <!-- Home -->
+    <string name="home_lead">Check whether Android tells this app that a VPN is on.</string>
+    <string name="home_local">The check runs on the phone itself and sends nothing anywhere. The app contacts websites only after a separate tap from you.</string>
+    <string name="home_saved">My checks</string>
+    <string name="home_no_check">Not checked yet</string>
+    <string name="home_has_check">Checked: %1$s</string>
+    <string name="btn_start">Start checking</string>
+    <string name="btn_check">Check another mode</string>
+    <string name="btn_recheck">Check a mode again</string>
+    <string name="btn_compare">Compare checks</string>
+    <string name="btn_delete">Delete my checks</string>
+    <string name="btn_about">How it works</string>
+
+    <!-- Mode choice -->
+    <string name="choose_title">How is the phone set up right now?</string>
+    <string name="mode_none">No VPN</string>
+    <string name="mode_vpn">VPN on</string>
+    <string name="mode_excluded">VPN on, this app excluded</string>
+    <string name="choose_note">You pick the mode. The app does not change any settings and cannot verify your choice.</string>
+    <string name="choose_excluded_note">The third mode applies only if your VPN app lets you choose apps. There are two kinds of settings.\n\nA list of exceptions: add this app to it.\n\nA list of apps that use the VPN: remove this app from it.\n\nThen turn the VPN off and on again. No such setting: skip this mode.</string>
+    <string name="choose_replace">There is already a check for “%1$s”. A new one will replace it.</string>
+    <string name="btn_measure">Check on this phone</string>
+    <string name="btn_back">Back</string>
+
+    <!-- Running -->
+    <string name="running_title">Checking “%1$s”</string>
+    <string name="running_local">Reading what Android tells the app about networks…</string>
+    <string name="running_site">Waiting for two websites…</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="interrupted">The previous check was interrupted. You can run it again.</string>
+
+    <!-- Result -->
+    <string name="result_title">Mode “%1$s”</string>
+    <string name="verdict_yes">Yes. Android shows this app a sign of a VPN.</string>
+    <string name="verdict_no">No. The app found none of the three signs.</string>
+    <string name="verdict_unknown">Could not give a full answer.</string>
+    <string name="verdict_short_yes">VPN sign visible</string>
+    <string name="verdict_short_no">no VPN signs</string>
+    <string name="verdict_short_unknown">no full answer</string>
+    <string name="verdict_scope">The app checks three signs that Android gives any app without special permissions. It does not check other ways.</string>
+
+    <string name="q_active">VPN on the app\'s active network?</string>
+    <string name="q_any">VPN among the networks the app sees?</string>
+    <string name="q_iface">An interface that looks like a tunnel?</string>
+    <string name="q_site">Exit address seen by websites</string>
+    <string name="q_active_short">VPN on active network</string>
+    <string name="q_any_short">VPN among networks</string>
+    <string name="q_iface_short">tunnel-like interface</string>
+    <string name="q_site_short">exit address at %1$s</string>
+
+    <string name="a_yes">Yes</string>
+    <string name="a_no">No</string>
+    <string name="a_unknown">Unknown</string>
+    <string name="a_not_checked">Not checked</string>
+    <string name="a_seen">Received, this is the reference</string>
+    <string name="a_site_same">Same at both websites</string>
+    <string name="a_site_diff">Different at both websites</string>
+    <string name="a_site_split">The websites gave different answers</string>
+    <string name="a_site_one_same">Same, but only one website could be compared</string>
+    <string name="a_site_one_diff">Different, but only one website could be compared</string>
+    <string name="a_site_nocmp">Received, could not compare</string>
+
+    <string name="why_active_yes">The network Android picked for this app has the VPN flag.</string>
+    <string name="why_active_no">The network Android picked for this app has no VPN flag.</string>
+    <string name="why_no_active">The app has no active network right now.</string>
+    <string name="why_no_props">Android did not return the active network\'s properties.</string>
+    <string name="why_net_changed">The network changed during the check, so the readings do not match. Check again.</string>
+    <string name="why_error">Android returned an error while reading.</string>
+    <string name="why_any_yes">At least one network in the list has the VPN flag.</string>
+    <string name="why_any_no">All networks in the list were read, none has the VPN flag.</string>
+    <string name="why_any_empty">Android returned an empty network list.</string>
+    <string name="why_any_partial">Some networks could not be read, the rest have no VPN flag.</string>
+    <string name="why_iface_yes">One interface has a tunnel-like name. This is an indirect sign: the name does not tell whose tunnel it is or where packets go.</string>
+    <string name="why_iface_no">The interface list was read, no similar names.</string>
+    <string name="why_iface_unavailable">Android did not return the interface list.</string>
+
+    <string name="site_not_checked">The app asks websites only after you agree.</string>
+    <string name="site_base">Other modes are compared with these answers.</string>
+    <string name="site_base_one">One website of two answered. Other modes can be compared only by it.</string>
+    <string name="site_same">Both websites see the same address as in “No VPN”.</string>
+    <string name="site_different">Both websites see a different address than in “No VPN”.</string>
+    <string name="site_split">Some websites see a different address. A VPN app may send different websites along different paths, this is not an error. The check does not show why it happened.</string>
+    <string name="site_one">This is based on one website only. The other one could not be compared.</string>
+    <string name="site_no_base">Nothing to compare with: no answer from this website for “No VPN” in this session.</string>
+    <string name="site_cannot_family">Cannot compare: the addresses are of different IP versions.</string>
+    <string name="site_cannot_network">Cannot compare: the network changed or the app restarted after the check. Check this mode again.</string>
+    <string name="site_old">This answer is from an earlier session. To compare again, ask the websites once more, starting with “No VPN”.</string>
+    <string name="site_fail_timeout">Did not answer in time. This does not mean the request never reached it.</string>
+    <string name="site_fail_http">Answered with an error.</string>
+    <string name="site_fail_bad">Sent an answer that does not look like an address.</string>
+    <string name="site_fail_network">The request failed, no connection to the website.</string>
+    <string name="site_note">The comparison only tells what these two websites saw at the moments of the requests. If the phone switched Wi-Fi or mobile network between checks, the reason for a difference is unknown.</string>
+
+    <string name="mismatch_excluded">You marked the app as excluded, but Android shows a VPN on this app\'s active network. Check again or change the mode.</string>
+    <string name="mismatch_none">You marked “No VPN”, but Android shows a VPN. Check again or change the mode.</string>
+    <string name="mismatch_vpn">You marked “VPN on”, but Android shows no VPN on any of this app\'s networks. Check again or change the mode.</string>
+
+    <string name="btn_site">Ask websites for the exit address</string>
+    <string name="btn_site_again">Ask the websites again</string>
+    <string name="btn_next">Check another mode</string>
+    <string name="btn_repeat">Check again</string>
+    <string name="btn_relabel">Change the mode of this check</string>
+    <string name="btn_replace">Replace</string>
+    <string name="btn_details_show">How this was measured</string>
+    <string name="btn_details_hide">Hide details</string>
+    <string name="btn_home">Home</string>
+
+    <string name="details_active">Active network: ConnectivityManager.getActiveNetwork(), then NetworkCapabilities.hasTransport(TRANSPORT_VPN).</string>
+    <string name="details_any">Networks: ConnectivityManager.getAllNetworks(). Total %1$d, with VPN flag %2$d, unreadable %3$d.</string>
+    <string name="details_iface">Interfaces: NetworkInterface.getNetworkInterfaces(). Total %1$d, up and with a tunnel-like name %2$d. Names are not stored.</string>
+    <string name="details_site">Websites: one HTTPS request each to %1$s and %2$s over the app\'s usual path, no redirects, no retries. The addresses are kept only in memory while the app is open and are never shown.</string>
+    <string name="details_storage">Only the answers “yes”, “no”, “unknown” and the counts above are stored, one check per mode, in the app\'s internal storage.</string>
+
+    <!-- Consent -->
+    <string name="consent_title">Ask websites for the exit address?</string>
+    <string name="consent_body1">Recipients: %1$s and %2$s. Each will see the address the request came from and the time of the request.</string>
+    <string name="consent_why2">There are two websites because a VPN app may send different websites along different paths.</string>
+    <string name="consent_body2">Each website gets one request over the network Android picked for the app. Your check results are not sent.</string>
+    <string name="consent_body3">The addresses are not shown and not included in the summary. The app only compares each website\'s answer with its own answer for “No VPN” in this session.</string>
+    <string name="btn_send">Send two requests</string>
+    <string name="btn_skip">Not now</string>
+
+    <!-- Compare -->
+    <string name="compare_title">Compare modes</string>
+    <string name="compare_one">There is only one check so far. Check another mode to have something to compare.</string>
+    <string name="compare_changed">Changed between modes: %1$s.</string>
+    <string name="compare_same">Did not change: %1$s.</string>
+    <string name="compare_missing">not checked</string>
+    <string name="btn_share">Share a summary</string>
+    <string name="sum_site_not">not checked</string>
+    <string name="sum_site_fail">failed</string>
+    <string name="sum_site_base">received, reference</string>
+    <string name="sum_site_same">same as “No VPN”</string>
+    <string name="sum_site_diff">differs from “No VPN”</string>
+    <string name="sum_site_nocmp">received, could not compare</string>
+
+    <!-- Summary -->
+    <string name="preview_title">Summary to share</string>
+    <string name="preview_note">Exactly this text will be sent. It contains no IP addresses, no names of networks or VPN apps, no phone model and no time. You choose the recipient.</string>
+    <string name="preview_android">Include Android version</string>
+    <string name="btn_choose_recipient">Choose recipient</string>
+    <string name="share_chooser">Check summary</string>
+    <string name="summary_head">%1$s, version %2$s</string>
+    <string name="summary_android">Android %1$s (API %2$d)</string>
+    <string name="summary_line">%1$s: %2$s</string>
+    <string name="sum_counts">Networks %1$d, with VPN flag %2$d. Interfaces %3$d, tunnel-like %4$d</string>
+    <string name="sum_repo">Check your own phone: %1$s</string>
+
+    <!-- Delete and relabel -->
+    <string name="quoted">“%1$s”</string>
+    <string name="delete_title">Delete checks?</string>
+    <string name="delete_body">These checks will be deleted: %1$s. This cannot be undone.</string>
+    <string name="btn_delete_confirm">Delete</string>
+    <string name="deleted">Checks deleted</string>
+    <string name="relabel_title">Which mode is this check for?</string>
+    <string name="relabel_replace">There is already a check for “%1$s”. It will be replaced.</string>
+
+    <!-- About -->
+    <string name="about_title">How it works</string>
+    <string name="about_1">The app checks three signs that Android gives any app with the ordinary Internet and Network state permissions. Android grants these permissions without asking.</string>
+    <string name="about_2">1. The VPN flag on the active network: the one Android uses for this app\'s connections.</string>
+    <string name="about_3">2. The VPN flag on any network in the list Android gives the app.</string>
+    <string name="about_4">3. An interface with a tunnel-like name. This is an indirect sign.</string>
+    <string name="about_5">The app does not scan ports, does not look for installed apps, does not read system files and does not look up the carrier.</string>
+    <string name="about_6">The app contacts websites only after you agree: one request to each of the two websites per tap. Checks and the summary go nowhere by themselves: you send the summary and you choose the recipient.</string>
+    <string name="about_7">Checks are kept in the app\'s internal storage, one per mode, without addresses. Delete them with the button on the home screen or by uninstalling the app.</string>
+    <string name="about_8">The answer is about this app on this phone. Another app may get different information. What a particular app does with it, this check does not show.</string>
+    <string name="about_version">Version %1$s. Source code, latest version and file fingerprints: %2$s</string>
+</resources>

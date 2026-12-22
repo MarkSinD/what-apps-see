@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Русский комплект, он же по умолчанию. Точная копия лежит в values-ru, build.py проверяет, что копии совпадают.
+     Английский: values-en/strings.xml. -->
+<resources>
+    <string name="app_name">Тестовый VPN без интернета</string>
+    <string name="hint">Это не VPN-сервис. Он нужен, чтобы проверить приложение «Что видит приложение», если своей VPN-программы нет.\n\nПока тестовый VPN включён, интернета у приложений внутри него нет. Наружу он ничего не отправляет. После проверки выключите его.</string>
+    <string name="btn_full">Включить для всех приложений</string>
+    <string name="btn_exclude">Включить, но исключить «Что видит приложение»</string>
+    <string name="btn_off">Выключить</string>
+    <string name="btn_leak">Для разработчиков: включить с исключённым маршрутом</string>
+    <string name="btn_leak_old">Исключённый маршрут: нужен Android 13 и новее</string>
+    <string name="st_off">Тестовый VPN выключен</string>
+    <string name="st_full">Тестовый VPN включён для всех приложений</string>
+    <string name="st_exclude">Тестовый VPN включён, «Что видит приложение» исключено</string>
+    <string name="st_leak">Тестовый VPN включён, один маршрут исключён</string>
+    <string name="st_wait">Ждём вашего согласия в окне Android</string>
+    <string name="st_working">Подождите…</string>
+    <string name="st_no_consent">Тестовый VPN выключен: Android не дал его включить, согласия не было</string>
+    <string name="st_no_observer">Тестовый VPN выключен: приложение «Что видит приложение» не установлено, исключать нечего</string>
+    <string name="st_revoked">Тестовый VPN выключен: его остановил Android или другая VPN-программа</string>
+    <string name="st_error">Тестовый VPN выключен: Android вернул ошибку</string>
+</resources>

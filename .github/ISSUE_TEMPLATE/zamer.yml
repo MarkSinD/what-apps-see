@@ -1,0 +1,43 @@
+name: Мой замер / My check
+description: Что показало приложение на вашем телефоне / What the app showed on your phone
+title: "Замер: "
+labels: ["замер"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Issue видят все, и он связан с вашим профилем GitHub.
+        Не пишите IP-адреса, адреса своих серверов, ключи и ссылки-подписки. Не прикладывайте снимки настроек VPN.
+
+        Everyone can read this issue, and it is linked to your GitHub profile.
+        Do not post IP addresses, your server names, keys or subscription links. Do not attach screenshots of VPN settings.
+  - type: textarea
+    id: summary
+    attributes:
+      label: Сводка из приложения / Summary from the app
+      description: «Сравнить замеры», затем «Поделиться сводкой» / “Compare checks”, then “Share a summary”
+      render: text
+    validations:
+      required: true
+  - type: input
+    id: phone
+    attributes:
+      label: Марка телефона / Phone brand
+      description: Модель не нужна / No model needed
+      placeholder: Samsung, Xiaomi, эмулятор / emulator
+  - type: dropdown
+    id: split
+    attributes:
+      label: Как в вашей VPN-программе выбираются приложения / How your VPN app chooses apps
+      options:
+        - Список исключений / A list of exceptions
+        - Список тех, кто идёт через VPN / A list of apps that use the VPN
+        - Такой настройки нет / No such setting
+        - Не проверял / Did not check
+  - type: checkboxes
+    id: clean
+    attributes:
+      label: Перед отправкой / Before you send
+      options:
+        - label: В тексте нет IP-адресов, адресов серверов и ключей / There are no IP addresses, server names or keys in the text
+          required: true

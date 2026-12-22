@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Русский комплект, он же по умолчанию. Точная копия лежит в values-ru: без неё при списке языков
+     «русский, английский» Android выбрал бы values-en. build.py проверяет, что копии совпадают.
+     Английский: values-en/strings.xml. -->
+<resources>
+    <string name="app_name">Что видит приложение</string>
+
+    <!-- Главный экран -->
+    <string name="home_lead">Проверьте, показывает ли Android этому приложению, что на телефоне включён VPN.</string>
+    <string name="home_local">Замер идёт на самом телефоне и ничего никуда не отправляет. К сайтам приложение обращается только по вашему отдельному нажатию.</string>
+    <string name="home_saved">Мои замеры</string>
+    <string name="home_no_check">Ещё нет замера</string>
+    <string name="home_has_check">Есть замер: %1$s</string>
+    <string name="btn_start">Начать проверку</string>
+    <string name="btn_check">Проверить ещё режим</string>
+    <string name="btn_recheck">Проверить режим заново</string>
+    <string name="btn_compare">Сравнить замеры</string>
+    <string name="btn_delete">Удалить мои замеры</string>
+    <string name="btn_about">Как это работает</string>
+
+    <!-- Выбор режима -->
+    <string name="choose_title">Как настроен телефон сейчас?</string>
+    <string name="mode_none">Без VPN</string>
+    <string name="mode_vpn">VPN включён</string>
+    <string name="mode_excluded">VPN включён, это приложение исключено</string>
+    <string name="choose_note">Режим отмечаете вы. Приложение настройки не меняет и не может проверить, что отметка верна.</string>
+    <string name="choose_excluded_note">Третий режим нужен, только если в вашей VPN-программе можно выбирать приложения. Бывает два вида настройки.\n\nСписок исключений: добавьте в него это приложение.\n\nСписок тех, кто идёт через VPN: уберите из него это приложение.\n\nПосле правки выключите и снова включите VPN. Нет такой настройки: режим пропустите.</string>
+    <string name="choose_replace">Для режима «%1$s» уже есть замер. Новый заменит его.</string>
+    <string name="btn_measure">Проверить на телефоне</string>
+    <string name="btn_back">Назад</string>
+
+    <!-- Замер -->
+    <string name="running_title">Проверяем режим «%1$s»</string>
+    <string name="running_local">Читаем, что Android сообщает приложению о сетях…</string>
+    <string name="running_site">Ждём ответа двух сайтов…</string>
+    <string name="btn_cancel">Отменить</string>
+    <string name="interrupted">Прошлая проверка прервалась. Её можно повторить.</string>
+
+    <!-- Итог -->
+    <string name="result_title">Режим «%1$s»</string>
+    <string name="verdict_yes">Да. Android показывает этому приложению признак VPN.</string>
+    <string name="verdict_no">Нет. Ни одного из трёх признаков приложение не нашло.</string>
+    <string name="verdict_unknown">Ответить полностью не удалось.</string>
+    <string name="verdict_short_yes">признак VPN виден</string>
+    <string name="verdict_short_no">признаков VPN нет</string>
+    <string name="verdict_short_unknown">не удалось ответить</string>
+    <string name="verdict_scope">Приложение проверяет три признака, которые Android сообщает любому приложению без особых разрешений. Другие способы оно не проверяет.</string>
+
+    <string name="q_active">VPN у активной сети приложения?</string>
+    <string name="q_any">VPN среди сетей, которые видит приложение?</string>
+    <string name="q_iface">Есть интерфейс, похожий на туннель?</string>
+    <string name="q_site">Адрес выхода, который видят сайты</string>
+    <string name="q_active_short">VPN у активной сети</string>
+    <string name="q_any_short">VPN среди сетей</string>
+    <string name="q_iface_short">интерфейс, похожий на туннель</string>
+    <string name="q_site_short">адрес выхода у %1$s</string>
+
+    <string name="a_yes">Да</string>
+    <string name="a_no">Нет</string>
+    <string name="a_unknown">Не удалось</string>
+    <string name="a_not_checked">Не проверяли</string>
+    <string name="a_seen">Получен, это точка отсчёта</string>
+    <string name="a_site_same">Совпал у обоих сайтов</string>
+    <string name="a_site_diff">Другой у обоих сайтов</string>
+    <string name="a_site_split">Сайты ответили по-разному</string>
+    <string name="a_site_one_same">Совпал, но сравнить удалось только один сайт</string>
+    <string name="a_site_one_diff">Другой, но сравнить удалось только один сайт</string>
+    <string name="a_site_nocmp">Получен, сравнить не удалось</string>
+
+    <string name="why_active_yes">У сети, которую Android выбрал для этого приложения, есть флаг VPN.</string>
+    <string name="why_active_no">У сети, которую Android выбрал для этого приложения, флага VPN нет.</string>
+    <string name="why_no_active">У приложения сейчас нет активной сети.</string>
+    <string name="why_no_props">Android не отдал свойства активной сети.</string>
+    <string name="why_net_changed">Сеть сменилась во время замера, показания не согласованы. Повторите замер.</string>
+    <string name="why_error">Android вернул ошибку при чтении.</string>
+    <string name="why_any_yes">Хотя бы у одной сети из списка есть флаг VPN.</string>
+    <string name="why_any_no">Прочитаны все сети из списка, флага VPN нет ни у одной.</string>
+    <string name="why_any_empty">Android вернул пустой список сетей.</string>
+    <string name="why_any_partial">Свойства части сетей не прочитаны, у остальных флага VPN нет.</string>
+    <string name="why_iface_yes">У одного из интерфейсов имя, как у туннеля. Это косвенный признак: по имени не видно, чей это туннель и куда идут пакеты.</string>
+    <string name="why_iface_no">Список интерфейсов прочитан, похожих имён нет.</string>
+    <string name="why_iface_unavailable">Android не отдал список интерфейсов.</string>
+
+    <string name="site_not_checked">Приложение спрашивает сайты только после вашего согласия.</string>
+    <string name="site_base">С этими ответами сравниваются другие режимы.</string>
+    <string name="site_base_one">Ответил один сайт из двух. Другие режимы можно будет сравнить только по нему.</string>
+    <string name="site_same">Оба сайта видят тот же адрес, что и в режиме «Без VPN».</string>
+    <string name="site_different">Оба сайта видят не тот адрес, что в режиме «Без VPN».</string>
+    <string name="site_split">Часть сайтов видит другой адрес. VPN-программа может вести разные сайты разными путями, это не ошибка. Почему так вышло, замер не показывает.</string>
+    <string name="site_one">Вывод только по одному сайту. Второй сравнить не удалось.</string>
+    <string name="site_no_base">Сравнить не с чем: в этом сеансе нет ответа этого сайта для режима «Без VPN».</string>
+    <string name="site_cannot_family">Сравнить нельзя: адреса разных версий IP.</string>
+    <string name="site_cannot_network">Сравнить нельзя: после замера сменилась сеть или приложение перезапускалось. Повторите замер этого режима.</string>
+    <string name="site_old">Этот ответ из прошлого сеанса. Чтобы сравнить заново, спросите сайты ещё раз, начиная с режима «Без VPN».</string>
+    <string name="site_fail_timeout">Не ответил вовремя. Это не значит, что запрос до него не дошёл.</string>
+    <string name="site_fail_http">Ответил ошибкой.</string>
+    <string name="site_fail_bad">Прислал ответ, не похожий на адрес.</string>
+    <string name="site_fail_network">Запрос не прошёл, связи с сайтом нет.</string>
+    <string name="site_note">Сравнение говорит только о том, что увидели эти два сайта в моменты запросов. Если между замерами телефон сменил Wi-Fi или мобильную сеть, причина разницы неизвестна.</string>
+
+    <string name="mismatch_excluded">Вы отметили исключение, но Android показывает VPN у активной сети этого приложения. Повторите замер или смените режим.</string>
+    <string name="mismatch_none">Вы отметили «Без VPN», но Android показывает VPN. Повторите замер или смените режим.</string>
+    <string name="mismatch_vpn">Вы отметили «VPN включён», но Android не показывает VPN ни у одной сети этого приложения. Повторите замер или смените режим.</string>
+
+    <string name="btn_site">Спросить сайты об адресе выхода</string>
+    <string name="btn_site_again">Спросить сайты ещё раз</string>
+    <string name="btn_next">Проверить другой режим</string>
+    <string name="btn_repeat">Повторить замер</string>
+    <string name="btn_relabel">Сменить режим этого замера</string>
+    <string name="btn_replace">Заменить</string>
+    <string name="btn_details_show">Как получен результат</string>
+    <string name="btn_details_hide">Скрыть подробности</string>
+    <string name="btn_home">На главный экран</string>
+
+    <string name="details_active">Активная сеть: ConnectivityManager.getActiveNetwork(), затем NetworkCapabilities.hasTransport(TRANSPORT_VPN).</string>
+    <string name="details_any">Сети: ConnectivityManager.getAllNetworks(). Всего %1$d, с флагом VPN %2$d, без свойств %3$d.</string>
+    <string name="details_iface">Интерфейсы: NetworkInterface.getNetworkInterfaces(). Всего %1$d, поднятых с именем, как у туннеля, %2$d. Имена не сохраняются.</string>
+    <string name="details_site">Сайты: по одному запросу HTTPS к %1$s и %2$s обычным путём приложения, без перенаправлений и повторов. Адреса держатся только в памяти, пока приложение открыто, и на экран не выводятся.</string>
+    <string name="details_storage">Сохраняются только ответы «да», «нет», «не удалось» и счётчики выше, по одному замеру на режим, во внутренней памяти приложения.</string>
+
+    <!-- Согласие на запрос к сайту -->
+    <string name="consent_title">Спросить сайты об адресе выхода?</string>
+    <string name="consent_body1">Получатели: %1$s и %2$s. Каждый увидит адрес, с которого пришёл запрос, и время запроса.</string>
+    <string name="consent_why2">Сайтов два, потому что VPN-программа может вести разные сайты разными путями.</string>
+    <string name="consent_body2">Каждому сайту уйдёт один запрос через сеть, которую Android выбрал для приложения. Результаты замера на сайты не отправляются.</string>
+    <string name="consent_body3">Адреса на экран не выводятся и в сводку не попадают. Приложение только сравнит ответ каждого сайта с его же ответом в режиме «Без VPN» в этом сеансе.</string>
+    <string name="btn_send">Отправить два запроса</string>
+    <string name="btn_skip">Не сейчас</string>
+
+    <!-- Сравнение -->
+    <string name="compare_title">Сравнение режимов</string>
+    <string name="compare_one">Есть только один замер. Проверьте ещё один режим, чтобы было что сравнить.</string>
+    <string name="compare_changed">Изменилось между режимами: %1$s.</string>
+    <string name="compare_same">Не изменилось: %1$s.</string>
+    <string name="compare_missing">нет замера</string>
+    <string name="btn_share">Поделиться сводкой</string>
+    <string name="sum_site_not">не проверяли</string>
+    <string name="sum_site_fail">не удалось</string>
+    <string name="sum_site_base">получен, точка отсчёта</string>
+    <string name="sum_site_same">совпал с «Без VPN»</string>
+    <string name="sum_site_diff">не совпал с «Без VPN»</string>
+    <string name="sum_site_nocmp">получен, сравнить не удалось</string>
+
+    <!-- Сводка -->
+    <string name="preview_title">Сводка для отправки</string>
+    <string name="preview_note">Отправится ровно этот текст. IP-адресов, названий сетей и VPN-программ, модели телефона и времени в нём нет. Получателя выбираете вы.</string>
+    <string name="preview_android">Добавить версию Android</string>
+    <string name="btn_choose_recipient">Выбрать получателя</string>
+    <string name="share_chooser">Сводка замеров</string>
+    <string name="summary_head">%1$s, версия %2$s</string>
+    <string name="summary_android">Android %1$s (API %2$d)</string>
+    <string name="summary_line">%1$s: %2$s</string>
+    <string name="sum_counts">Сетей %1$d, с флагом VPN %2$d. Интерфейсов %3$d, похожих на туннель %4$d</string>
+    <string name="sum_repo">Проверить свой телефон: %1$s</string>
+
+    <!-- Удаление и смена режима -->
+    <string name="quoted">«%1$s»</string>
+    <string name="delete_title">Удалить замеры?</string>
+    <string name="delete_body">Будут удалены замеры: %1$s. Вернуть их нельзя.</string>
+    <string name="btn_delete_confirm">Удалить</string>
+    <string name="deleted">Замеры удалены</string>
+    <string name="relabel_title">К какому режиму относится этот замер?</string>
+    <string name="relabel_replace">В режиме «%1$s» уже есть замер. Он будет заменён.</string>
+
+    <!-- Справка -->
+    <string name="about_title">Как это работает</string>
+    <string name="about_1">Приложение проверяет три признака, которые Android сообщает любому приложению с обычными разрешениями «Интернет» и «Состояние сети». Эти разрешения Android выдаёт без вопроса.</string>
+    <string name="about_2">1. Флаг VPN у активной сети: той, через которую Android ведёт соединения этого приложения.</string>
+    <string name="about_3">2. Флаг VPN у любой сети из списка, который Android отдаёт приложению.</string>
+    <string name="about_4">3. Интерфейс с именем, как у туннеля. Это косвенный признак.</string>
+    <string name="about_5">Приложение не перебирает порты, не ищет установленные программы, не читает системные файлы и не узнаёт оператора.</string>
+    <string name="about_6">К сайтам приложение обращается только после вашего согласия: по одному запросу к каждому из двух сайтов на одно нажатие. Замеры и сводка сами никуда не уходят: сводку отправляете вы, получателя выбираете тоже вы.</string>
+    <string name="about_7">Замеры хранятся во внутренней памяти приложения, по одному на режим, без адресов. Удалить их можно кнопкой на главном экране или вместе с приложением.</string>
+    <string name="about_8">Ответ относится к этому приложению на этом телефоне. Другое приложение может получать другие сведения. Что делает с ними конкретное приложение, этот замер не показывает.</string>
+    <string name="about_version">Версия %1$s. Исходный код, свежая версия и отпечатки файла: %2$s</string>
+</resources>
